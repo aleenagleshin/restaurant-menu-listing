@@ -1,0 +1,5 @@
+{
+  "name": "GourmetQR - Digital Menu System",
+  "description": "A comprehensive restaurant QR menu system with customer ordering interface and admin management dashboard, featuring local storage persistence.",
+  "requestFramePermissions": []
+}
